@@ -1,0 +1,17 @@
+{
+  "name": "simple-quoted-printable-encoding",
+  "version": "0.1.0",
+  "description": "Converts Unicode text to and from an ASCII-safe format using = signs.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {}
+}
